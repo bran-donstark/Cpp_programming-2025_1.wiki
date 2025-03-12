@@ -1,1 +1,1 @@
-Welcome to the C--programming-2025_1 wiki!
+2025 - 1학기 C++ programming 8조 과제 제출 위키입니다.
