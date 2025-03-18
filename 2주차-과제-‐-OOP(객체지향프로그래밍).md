@@ -1,6 +1,6 @@
 # 객체 지향 프로그래밍(Object-Oriented Programming, OOP)
 
-객체 지향 프로그래밍(OOP)은 프로그램을 독립적인 단위인 '객체'들의 모임으로 구성하고, 이 객체들이 서로 상호작용하며 동작하도록 설계하는 프로그래밍 패러다임입니다. OOP의 핵심 개념은 **캡슐화(Encapsulation), 상속(Inheritance), 다형성(Polymorphism), 추상화(Abstraction)**입니다.
+객체 지향 프로그래밍(OOP)은 프로그램을 독립적인 단위인 '객체'들의 모임으로 구성하고, 이 객체들이 서로 상호작용하며 동작하도록 설계하는 프로그래밍 패러다임입니다. OOP의 핵심 개념은 **캡슐화(Encapsulation), 상속(Inheritance), 다형성(Polymorphism), 추상화(Abstraction)** 입니다.
 
 ## 1. 주요 개념
 
